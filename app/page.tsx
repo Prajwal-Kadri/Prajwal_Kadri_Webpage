@@ -4,7 +4,7 @@ import { useState } from "react";
 
 const links = {
   linkedin: "https://www.linkedin.com/in/prajwalkadri/",
-  github: "https://github.com/thedragoncoder",
+  github: "https://github.com/Prajwal-Kadri",
   scholar: "https://scholar.google.com/citations?user=REqZexwAAAAJ&hl=en",
   email: "mailto:prajwalk17072001@gmail.com",
 };
@@ -16,9 +16,9 @@ const publications = [
 ];
 
 const projects = [
-  { title: "D2D Pairs Sharding Based on Distance", category: "Networks · ns-3 · 5G", summary: "Implemented distance-based D2D clustering and SINR calculation using an ns-3 simulation environment.", href: "https://github.com/thedragoncoder/D2D-clustering" },
-  { title: "CAPTCHA Solver", category: "Machine Learning · CNN", summary: "Built CNN-based CAPTCHA solvers and a web application for interactive prediction demos.", href: "https://github.com/thedragoncoder/IE.Recaptcha" },
-  { title: "NITK Social Media App", category: "Full-stack · Angular · Node.js", summary: "Created a campus platform for student discussions, anonymous questions, and organization event discovery.", href: "https://github.com/thedragoncoder/nitkSocialApp?tab=readme-ov-file" },
+  { title: "D2D Pairs Sharding Based on Distance", category: "Networks · ns-3 · 5G", summary: "Implemented distance-based D2D clustering and SINR calculation using an ns-3 simulation environment.", href: "https://github.com/Prajwal-Kadri/D2D-clustering" },
+  { title: "CAPTCHA Solver", category: "Machine Learning · CNN", summary: "Built CNN-based CAPTCHA solvers and a web application for interactive prediction demos.", href: "https://github.com/Prajwal-Kadri/IE.Recaptcha" },
+  { title: "NITK Social Media App", category: "Full-stack · Angular · Node.js", summary: "Created a campus platform for student discussions, anonymous questions, and organization event discovery.", href: "https://github.com/Prajwal-Kadri/nitkSocialApp?tab=readme-ov-file" },
 ];
 
 export default function Home() {
